@@ -4,11 +4,11 @@ Traducción y digitalización al español de la edición escaneada que anda por 
 
 > **Estado del proyecto:** **Terminado** (la traducción y digitalización ya están listas; quizá lo único pendiente a futuro sea resolver los problemas).  
 > **Aviso:** sigue siendo el mismo Jackson de mierda, denso, árido y difícil de entender en su esencia matemática y física, pero al menos ahora está en español.
-
+> **Cambios:** Para ver todas las novedades y cambios que se hicieron puedes revisar las lista de cambios dentro del documento.
 ## Cómo salió esto
 - **Impulso:** hecho por iniciativa propia, sin que nadie me obligara, solo por amor al arte.
-- **Apoyo:** armado con ayuda de **ChatGPT**, **Claude** y **Gemini** para traducir, acomodar texto y destrabar código.
-- **Base:** la última edición disponible del libro de electromagnetismo de Jackson.
+- **Apoyo:** armado con ayuda de mis unicos amigos: **ChatGPT**, **Claude** y **Gemini** para traducir, acomodar texto y destrabar código.
+- **Base:** la última edición disponible del libro de electromagnetismo de Jackson (3 edición).
 
 ## Compilación y entorno
 - **Editor:** TeXstudio.
